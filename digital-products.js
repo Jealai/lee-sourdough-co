@@ -22,11 +22,12 @@ window.COTTAGE_BAKERY_PRODUCTS = [
   {
     title: "Recipes",
     category: "Digital resource",
-    description: "Simple, dependable recipes for good bread and the table around it.",
-    price: "Coming soon",
-    badge: "Coming soon",
+    description: "Start with Smoked Sourdough Stuffing—herby sourdough, a golden top, and a smoky finish.",
+    price: "Free recipes",
+    badge: "Available now",
     icon: "⌁",
-    purchaseUrl: "",
+    actionLabel: "Explore recipes",
+    purchaseUrl: "recipes.html",
     previewUrl: ""
   },
   {
